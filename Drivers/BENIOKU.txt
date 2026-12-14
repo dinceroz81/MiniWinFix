@@ -1,0 +1,10 @@
+Bu klasore koyulan .inf suruculer (alt klasorler dahil) derleme sirasinda WinPE imajina eklenir.
+
+Ozellikle onerilen:
+  - Intel RST / VMD surucusu (11. nesil ve sonrasi Intel dizustu bilgisayarlarda disk
+    WinPE'de GORUNMEZ; bu surucu olmadan arac Windows'u bulamaz)
+  - Sunucu / RAID denetleyici suruculeri (HPE Smart Array, Dell PERC, LSI vb.)
+  - Gerekirse ag surucusu
+
+Derledikten sonra surucu eklemek icin imaji yeniden derlemek gerekmez:
+USB uzerindeki \MiniWinFix\Drivers klasorune koyun, acilista otomatik yuklenir.

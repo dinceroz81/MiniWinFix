@@ -1,0 +1,20 @@
+# Derleme ciktilari ve buyuk ikili dosyalar
+MiniWinFix_Build/
+Output/
+ClamAV/
+*.iso
+*.wim
+*.esd
+*.cab
+*.log
+
+# Ucuncu parti surucu ikilileri (yalnizca BENIOKU.txt repoda tutulur)
+Drivers/*
+!Drivers/BENIOKU.txt
+
+# Gecici / sistem dosyalari
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
